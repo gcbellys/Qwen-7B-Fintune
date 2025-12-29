@@ -1,0 +1,4 @@
+Model,Accuracy (%),Correct / Total
+Baseline,51.0,51/100
+SFT,74.0,74/100
+DPO,74.0,74/100
